@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="controlinventario.MainForm">
+  <grid id="27dc6" binding="mainPanel" layout-manager="GridLayoutManager" row-count="12" column-count="7" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="859" height="363"/>
+    </constraints>
+    <properties>
+      <background color="-7566196"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <component id="e32c1" class="javax.swing.JLabel" binding="jlabel_cabecera">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="6" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Berlin Sans FB Demi" size="20"/>
+          <text value="Control de Inventario"/>
+        </properties>
+      </component>
+      <component id="ec447" class="javax.swing.JTextField" binding="jtextFieldSKU">
+        <constraints>
+          <grid row="7" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="d5005" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="JetBrains Mono ExtraBold"/>
+          <text value="SKU:"/>
+        </properties>
+      </component>
+      <component id="82b3" class="javax.swing.JTextField" binding="jTextFieldCat">
+        <constraints>
+          <grid row="7" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="629c6" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="6" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="JetBrains Mono ExtraBold"/>
+          <text value="CAT:"/>
+        </properties>
+      </component>
+      <component id="d11b9" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="6" column="3" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="JetBrains Mono ExtraBold"/>
+          <text value="NAME:"/>
+        </properties>
+      </component>
+      <component id="b1b5d" class="javax.swing.JTextField" binding="jTextFieldName">
+        <constraints>
+          <grid row="7" column="3" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="4ca9d" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="JetBrains Mono ExtraBold"/>
+          <text value="PRICE:"/>
+        </properties>
+      </component>
+      <component id="8d65a" class="javax.swing.JTextField" binding="jTextFieldPrice">
+        <constraints>
+          <grid row="9" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="de549" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="8" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="JetBrains Mono ExtraBold"/>
+          <text value="STOCK:"/>
+        </properties>
+      </component>
+      <component id="7951c" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="8" column="3" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="JetBrains Mono ExtraBold"/>
+          <text value="LOC:"/>
+        </properties>
+      </component>
+      <component id="e64cf" class="javax.swing.JTextField" binding="jTextFieldStock">
+        <constraints>
+          <grid row="9" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="df63c" class="javax.swing.JTextField" binding="jTextFieldLoc">
+        <constraints>
+          <grid row="9" column="3" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="43594" class="javax.swing.JRadioButton" binding="DISCRadioButton" default-binding="true">
+        <constraints>
+          <grid row="10" column="3" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-7566196"/>
+          <font name="JetBrains Mono ExtraBold"/>
+          <selected value="false"/>
+          <text value="DISC:"/>
+        </properties>
+      </component>
+      <component id="a2fc9" class="javax.swing.JButton" binding="buttonAdd">
+        <constraints>
+          <grid row="10" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-15042854"/>
+          <font name="CaskaydiaCove NFP SemiBold"/>
+          <foreground color="-1"/>
+          <text value="Añadir"/>
+        </properties>
+      </component>
+      <scrollpane id="63251">
+        <constraints>
+          <grid row="0" column="6" row-span="11" col-span="1" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-7566196"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="78553" class="javax.swing.JTable" binding="tableProductos">
+            <constraints/>
+            <properties>
+              <background color="-11899508"/>
+              <fillsViewportHeight value="true"/>
+              <focusable value="true"/>
+              <font name="JetBrains Mono" size="12"/>
+              <foreground color="-1"/>
+            </properties>
+          </component>
+        </children>
+      </scrollpane>
+      <component id="1fc73" class="javax.swing.JButton" binding="buttonMostrar">
+        <constraints>
+          <grid row="11" column="6" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-15042854"/>
+          <foreground color="-1"/>
+          <text value="Mostrar"/>
+        </properties>
+      </component>
+      <component id="477c7" class="javax.swing.JButton" binding="buttonEliminar">
+        <constraints>
+          <grid row="4" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-15042854"/>
+          <font name="CaskaydiaCove NFP SemiBold"/>
+          <foreground color="-1"/>
+          <text value="Eliminar"/>
+        </properties>
+      </component>
+      <component id="75bd6" class="javax.swing.JTextField" binding="jtextFieldBusqueda">
+        <constraints>
+          <grid row="3" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="1383a" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="3" column="3" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="🔎"/>
+        </properties>
+      </component>
+      <component id="deb39" class="javax.swing.JComboBox" binding="comboBoxCat">
+        <constraints>
+          <grid row="2" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <model>
+            <item value="SKU"/>
+            <item value="CAT"/>
+            <item value="NAME"/>
+          </model>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>
